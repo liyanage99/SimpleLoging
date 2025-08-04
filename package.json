@@ -2,7 +2,7 @@
   "name": "simple-login",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://<liyanage99>.github.io/<repository-name>",
+  "homepage": "https://<liyanage99>.github.io/<LoginPage>>",
 
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
