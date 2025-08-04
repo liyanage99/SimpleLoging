@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SimpleLoging/static/css/main.47e20bb8.css",
+    "main.js": "/SimpleLoging/static/js/main.417df694.js",
+    "static/js/453.fda10e48.chunk.js": "/SimpleLoging/static/js/453.fda10e48.chunk.js",
+    "index.html": "/SimpleLoging/index.html",
+    "main.47e20bb8.css.map": "/SimpleLoging/static/css/main.47e20bb8.css.map",
+    "main.417df694.js.map": "/SimpleLoging/static/js/main.417df694.js.map",
+    "453.fda10e48.chunk.js.map": "/SimpleLoging/static/js/453.fda10e48.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47e20bb8.css",
+    "static/js/main.417df694.js"
+  ]
+}
